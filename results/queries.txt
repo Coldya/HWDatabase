@@ -1,0 +1,31 @@
+|contract_id|option_type|strike_price|trade_count|
+|-----------|-----------|------------|-----------|
+|1          |call       |100         |3          |
+|2          |put        |100         |2          |
+|3          |call       |50          |3          |
+|4          |put        |45          |2          |
+|5          |call       |80          |0          |
+|6          |put        |75          |0          |
+|trade_id|account_name|ticker|option_type|quantity|price|
+|--------|------------|------|-----------|--------|-----|
+|10      |Sema        |YC    |call       |6       |5.5  |
+|6       |Sema        |NS    |call       |15      |2.8  |
+|5       |Gleb        |NS    |put        |8       |1.8  |
+|3       |Gleb        |NS    |call       |20      |2.5  |
+|2       |Sema        |YC    |put        |5       |4    |
+|account_id|account_name|total_commission|
+|----------|------------|----------------|
+|1         |Sema        |4.2             |
+|2         |Gleb        |3.6             |
+|3         |Sasha       |0               |
+|ticker|total|
+|------|-----|
+|NS    |56   |
+|YC    |27   |
+|trade_id|account_id|commission|
+|--------|----------|----------|
+|3       |2         |1.5       |
+|6       |1         |1.2       |
+|1       |1         |1         |
+|7       |2         |1         |
+|5       |2         |0.8       |
