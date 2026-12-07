@@ -1,7 +1,7 @@
 # HWDatabase
 ## 1.
 This database has information about options on an imaginary stock market: underlying asset, type of an option, trader accounts and finished deals. It can be used by a trader or an analyst to look through operations history, check comission for future trades and analyze market activity.
-## 2.![ER-diageamm](birzharogaikopyta - birzharogaikopyta - public.png)
+## 2.![ER diagram](<birzharogaikopyta - birzharogaikopyta - public.png>)
 ## 3. 
       - assets — each row represents an underlying stock identified by its ticker and company name
       - option_contracts — each row represents an option contract defined by its underlying asset, option type, strike price, and expiration date
